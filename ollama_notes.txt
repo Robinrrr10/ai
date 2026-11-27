@@ -48,6 +48,17 @@ ollama launch claude --model Qwen2.5-Coder:7B
 //This will run claude on given local model.
 Call won't got to the anthropic APIs
 
+
+To launch ollama with open code, use below command //opencode is the alernate opensource tool similar to claude
+ollama launch opencode --model giveModelName
+Eg:
+ollama launch opencode --model Qwen2.5-Coder:7B
+
+Use below command to check whether how much space command is consuming, context limit and status
+ollama ps
+//This will give the details of running model, its size, context allocated, status
+//if status is showing as stopping or stopped. this means model got stuck. It should not show
+
 Note:
 --
 If we wanted to store the model in different location, use below environment name and any our out path in user and system variable and restart the ollama
