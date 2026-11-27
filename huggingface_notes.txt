@@ -7,3 +7,31 @@ There all open source models, data sets and its related files would be there
 
 Below is the URL of hugging face
 https://huggingface.co/
+
+
+
+Hugging face CLI:
+There is the CLI command for hugging face.
+
+CLI Setup:
+To install in windows use below command in power shell:
+powershell -ExecutionPolicy ByPass -c "irm https://hf.co/cli/install.ps1 | iex"
+//This will install the hugging face CLI
+
+To view all commands and its usage give below command:
+hf --help
+
+To login and connect cli from you system to hugging face remote. use below command
+hf auth login
+//Here we can login
+
+To upload the model or file use below command
+hf upload <modelUrl> <filePath>
+Eg:
+hf upload robinrrr10/gold-prediction .\goldPricePrediction.joblib
+
+
+
+------------
+
+
