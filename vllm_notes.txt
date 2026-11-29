@@ -1,0 +1,7 @@
+
+VLLM Notes:
+----------
+
+vllm is the inference engine to run the model in efficient way.
+This can increase the performance of the model
+
